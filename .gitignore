@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+frontend-nextjs/node_modules/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+frontend-nextjs/.env
+frontend-nextjs/.env.local
+frontend-nextjs/.env.*
+!frontend-nextjs/.env.example
+
+# Local environments
+.venv/
+venv/
+.vscode/
+
+# Test and coverage output
+coverage/
+backend/coverage/
+frontend-nextjs/coverage/
+.nyc_output/
+jest-results.json
+test-lines.txt
+test-output.txt
+
+# Build and framework output
+.next/
+frontend-nextjs/.next/
+out/
+frontend-nextjs/out/
+dist/
+build/
+.cache/
+.turbo/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS/editor junk
+.DS_Store
+Thumbs.db

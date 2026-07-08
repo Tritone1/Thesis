@@ -1,0 +1,287 @@
+﻿[
+    {
+        "FullName":  "Thesis/.git/rebase-merge/git-rebase-todo.backup",
+        "Length":  1570,
+        "LastWriteTime":  "\/Date(1776784406000)\/"
+    },
+    {
+        "FullName":  "Thesis/database/migrations/001_add_coupon_columns_to_orders.sql",
+        "Length":  738,
+        "LastWriteTime":  "\/Date(1776784406000)\/"
+    },
+    {
+        "FullName":  "Thesis/database/migration_2024_complete_features.sql",
+        "Length":  9615,
+        "LastWriteTime":  "\/Date(1776784406000)\/"
+    },
+    {
+        "FullName":  "Thesis/database/optimize-queries.sql",
+        "Length":  11668,
+        "LastWriteTime":  "\/Date(1776784406000)\/"
+    },
+    {
+        "FullName":  "Thesis/database/schema.sql",
+        "Length":  36770,
+        "LastWriteTime":  "\/Date(1776784406000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/@swc/helpers/_/_ts_metadata/package.json",
+        "Length":  88,
+        "LastWriteTime":  "\/Date(1772568454000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/@types/json5/types-metadata.json",
+        "Length":  728,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/ajv/lib/refs/data.json",
+        "Length":  551,
+        "LastWriteTime":  "\/Date(1772568452000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/data-view-buffer/package.json",
+        "Length":  2352,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/data-view-buffer/tsconfig.json",
+        "Length":  264,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/data-view-byte-length/package.json",
+        "Length":  2445,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/data-view-byte-length/tsconfig.json",
+        "Length":  242,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/data-view-byte-offset/package.json",
+        "Length":  2498,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/data-view-byte-offset/tsconfig.json",
+        "Length":  116,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/define-data-property/package.json",
+        "Length":  2856,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/define-data-property/tsconfig.json",
+        "Length":  4883,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/form-data/package.json",
+        "Length":  3008,
+        "LastWriteTime":  "\/Date(1775332176000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/is-data-view/package.json",
+        "Length":  2797,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/is-data-view/tsconfig.json",
+        "Length":  116,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/collection.json",
+        "Length":  1607,
+        "LastWriteTime":  "\/Date(1772568448000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/extlang.json",
+        "Length":  3545,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/grandfathered.json",
+        "Length":  481,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/index.json",
+        "Length":  299015,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/language.json",
+        "Length":  114390,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/macrolanguage.json",
+        "Length":  796,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/meta.json",
+        "Length":  31,
+        "LastWriteTime":  "\/Date(1772568452000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/private-use.json",
+        "Length":  22,
+        "LastWriteTime":  "\/Date(1772568452000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/redundant.json",
+        "Length":  1246,
+        "LastWriteTime":  "\/Date(1772568452000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/region.json",
+        "Length":  4007,
+        "LastWriteTime":  "\/Date(1772568452000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/registry.json",
+        "Length":  1111658,
+        "LastWriteTime":  "\/Date(1772568452000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/script.json",
+        "Length":  3339,
+        "LastWriteTime":  "\/Date(1772568452000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/special.json",
+        "Length":  59,
+        "LastWriteTime":  "\/Date(1772568452000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/language-subtag-registry/data/json/variant.json",
+        "Length":  2108,
+        "LastWriteTime":  "\/Date(1772568452000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/next/dist/compiled/@next/font/dist/google/font-data.json",
+        "Length":  361530,
+        "LastWriteTime":  "\/Date(1772568462000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/next/dist/compiled/data-uri-to-buffer/package.json",
+        "Length":  131,
+        "LastWriteTime":  "\/Date(1772568462000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/node-releases/data/processed/envs.json",
+        "Length":  36401,
+        "LastWriteTime":  "\/Date(1772568448000)\/"
+    },
+    {
+        "FullName":  "Thesis/frontend-nextjs/node_modules/node-releases/data/release-schedule/release-schedule.json",
+        "Length":  2330,
+        "LastWriteTime":  "\/Date(1772568450000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/@babel/compat-data/data/corejs2-built-ins.json",
+        "Length":  41002,
+        "LastWriteTime":  "\/Date(1767372974000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/@babel/compat-data/data/corejs3-shipped-proposals.json",
+        "Length":  88,
+        "LastWriteTime":  "\/Date(1767372974000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/@babel/compat-data/data/native-modules.json",
+        "Length":  316,
+        "LastWriteTime":  "\/Date(1767372974000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/@babel/compat-data/data/overlapping-plugins.json",
+        "Length":  1198,
+        "LastWriteTime":  "\/Date(1767372974000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/@babel/compat-data/data/plugin-bugfixes.json",
+        "Length":  4151,
+        "LastWriteTime":  "\/Date(1767372974000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/@babel/compat-data/data/plugins.json",
+        "Length":  16954,
+        "LastWriteTime":  "\/Date(1767372974000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/@babel/compat-data/package.json",
+        "Length":  1192,
+        "LastWriteTime":  "\/Date(1767372974000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/@babel/helper-globals/data/browser-upper.json",
+        "Length":  19908,
+        "LastWriteTime":  "\/Date(1767372976000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/@babel/helper-globals/data/builtin-lower.json",
+        "Length":  203,
+        "LastWriteTime":  "\/Date(1767372976000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/@babel/helper-globals/data/builtin-upper.json",
+        "Length":  718,
+        "LastWriteTime":  "\/Date(1767372976000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/@google/generative-ai/dist/tsdoc-metadata.json",
+        "Length":  329,
+        "LastWriteTime":  "\/Date(1774368506000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/ajv/dist/refs/data.json",
+        "Length":  409,
+        "LastWriteTime":  "\/Date(1767372982000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/ajv/dist/refs/json-schema-2019-09/meta/meta-data.json",
+        "Length":  758,
+        "LastWriteTime":  "\/Date(1767372982000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/ajv/dist/refs/json-schema-2020-12/meta/meta-data.json",
+        "Length":  758,
+        "LastWriteTime":  "\/Date(1767372982000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/ajv/lib/refs/data.json",
+        "Length":  409,
+        "LastWriteTime":  "\/Date(1767372982000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/ajv/lib/refs/json-schema-2019-09/meta/meta-data.json",
+        "Length":  758,
+        "LastWriteTime":  "\/Date(1767372982000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/ajv/lib/refs/json-schema-2020-12/meta/meta-data.json",
+        "Length":  758,
+        "LastWriteTime":  "\/Date(1767372982000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/form-data/package.json",
+        "Length":  3006,
+        "LastWriteTime":  "\/Date(1767372990000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/node-releases/data/processed/envs.json",
+        "Length":  36186,
+        "LastWriteTime":  "\/Date(1767373000000)\/"
+    },
+    {
+        "FullName":  "Thesis/node_modules/node-releases/data/release-schedule/release-schedule.json",
+        "Length":  2323,
+        "LastWriteTime":  "\/Date(1767373000000)\/"
+    }
+]
