@@ -61,3 +61,14 @@ Initialize the database using the repository's schema/setup files as appropriate
 - Structured tool outputs, grounding checks, rate limits and monitoring.
 
 These are roadmap items, not implemented features claimed by this README.
+
+
+## Optional grounded AI shopping upgrade
+
+Set server-side GEMINI_API_KEY and GEMINI_MODEL to a supported Gemini model with function calling and JSON output, then set AI_GROUNDED_SHOPPING_ENABLED=true on staging. Optionally set GEMINI_EMBEDDING_MODEL to a compatible Gemini embedding model supporting batchEmbedContents. No new credentials belong in source control. The existing /api/ai-chat/message response contract and user-isolated conversation storage are retained.
+
+The optional pipeline extracts search terms and explicit maximum item price via Gemini function calling, retrieves up to 40 in-stock PostgreSQL products with parameterized queries, optionally ranks embeddings by cosine similarity, and asks the model to select up to five existing product IDs. It validates those IDs and rechecks stock and price before returning database records. The most recent eight conversation messages (bounded text) can inform retrieval. No user identity is sent explicitly, but query/history and public product data are sent to Gemini; avoid sensitive content. Per-user limits apply in-process. Provider failure returns a 503; embedding failure falls back to keyword retrieval. Existing legacy chat behavior remains when the flag is off. Other AI endpoints retain their existing behavior, including their legacy fallback limitations.
+
+This is bounded in-memory semantic retrieval and constrained retrieval-augmented recommendations, not a persistent vector index or free-text RAG generator. Model selection and semantic retrieval quality need validation; model-extracted budget constraints can be imperfect. No frontend or database migration is needed for this stage.
+
+Run from the repository root: `npx jest backend/tests/groundedShoppingService.test.js --runInBand`. Then run existing AI integration tests against a test database and exercise the existing chat UI with staging credentials. New tests are written, not executed in this change. Validate provider compatibility, conversation follow-ups, explicit budgets, irrelevant results, provider outages and stock/price changes before enabling.
