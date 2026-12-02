@@ -3,6 +3,10 @@ const router = express.Router();
 const { body, validationResult } = require('express-validator');
 const { authMiddleware } = require('../middleware/auth');
 const { GoogleGenerativeAI } = require('@google/generative-ai');
+const { runShopping } = require('../services/groundedShoppingService');
+const { randomUUID } = require('node:crypto');
+const rateLimit = require('express-rate-limit');
+const shoppingLimit = rateLimit({ windowMs: 60000, max: 5, keyGenerator: req => String(req.user.userId), message: {success:false,message:'Too many shopping requests. Try again in a minute.'} });
 const { query: dbQuery } = require('../config/database');
 const {
   loadConversation,
@@ -13,7 +17,7 @@ const {
 
 // Initialize Gemini API
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY || 'test_key');
-const model = genAI.getGenerativeModel({ model: 'gemini-pro' });
+const model = genAI.getGenerativeModel({ model: process.env.GEMINI_MODEL || 'gemini-pro' });
 
 // Input validation middleware
 const validateMessage = [
@@ -569,16 +573,28 @@ function getMockResponse(message, productsFound = [], detectedCategory = null) {
  * POST /api/ai-chat/message
  * Send a message to Gemini AI assistant (or mock if API fails)
  */
-router.post('/message', authMiddleware, validateMessage, async (req, res) => {
+router.post('/message', authMiddleware, (req,res,next) => process.env.AI_GROUNDED_SHOPPING_ENABLED === 'true' ? shoppingLimit(req,res,next) : next(), validateMessage, async (req, res) => {
   try {
     if (handleValidationErrors(req, res)) return;
 
     const { message, conversationId } = req.body;
     const userId = req.user.userId;
-    const convId = conversationId || `conv_${Date.now()}`;
+    const convId = conversationId || `conv_${randomUUID()}`;
 
     // Load existing conversation history from database
     let conversationHistory = await loadConversation(userId, convId);
+
+    if (process.env.AI_GROUNDED_SHOPPING_ENABLED === 'true') {
+      if (!process.env.GEMINI_API_KEY || !process.env.GEMINI_MODEL) return res.status(503).json({success:false,message:'Shopping assistant is not configured.'});
+      try {
+        const result = await runShopping({message,history:conversationHistory,genAI,modelName:process.env.GEMINI_MODEL,embeddingName:process.env.GEMINI_EMBEDDING_MODEL});
+        conversationHistory.push({role:'user',parts:[{text:message}]},{role:'assistant',parts:[{text:result.message}],products:result.products});
+        await saveConversation(userId,convId,conversationHistory);
+        return res.json({success:true,...result,conversationId:convId});
+      } catch {
+        return res.status(503).json({success:false,message:'Shopping assistant is temporarily unavailable.'});
+      }
+    }
 
     // Add user message to history
     conversationHistory.push({
